@@ -179,7 +179,7 @@ python "<SKILL_DIR>/scripts/cdp_video.py" "<页面URL>"    # 监听媒体流 / �
 mkdir -p "<NOTES_DIR>" "<EVIDENCE_DIR>"
 # 写笔记到 NOTES_DIR/<主题>_要点与建议.md
 # 更新 NOTES_DIR/00_目录索引.md（份数 + 日期分组 + 来源平台）
-# 追加 <WORKSPACE>/.workbuddy/memory/YYYY-MM-DD.md
+# 追加 <WORKSPACE>/memory/YYYY-MM-DD.md（若该 Agent 支持工作日志）
 # present_files 交付笔记 + transcript.txt
 ```
 
