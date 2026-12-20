@@ -57,15 +57,15 @@ python scripts/asr_local.py <任意一段音频.wav> <输出.txt>
 
 ## 快速开始
 
-### 安装到 WorkBuddy（本工具）
+### 安装到 Agent（智能体）
 
-把整个仓库放到技能目录，重启后即可用：
+把整个仓库放到 Agent 的 skills（技能）目录，重新加载后即可用：
 
 ```
-<用户主目录>/.workbuddy/skills/link-video-study-notes/
+<skills 目录>/link-video-study-notes/
 ```
 
-其他兼容 Agent（智能体）一般把 `SKILL.md` 放进对应的 skills（技能）目录即可。
+不同 Agent 的技能目录位置不同，把整个仓库（含 `SKILL.md` 和 `scripts/`）放进对应目录即可。
 
 ### 依赖
 
@@ -169,7 +169,7 @@ python scripts/build_obsidian_tree.py obsidian_config.json   # 三级目录树 +
 
 ## 合规与免责声明
 
-- 本工具仅用于**个人学习与研究**。抓取平台内容请遵守对应平台的服务条款与当地法律。
+- 本 Skill（技能包）仅用于**个人学习与研究**。抓取平台内容请遵守对应平台的服务条款与当地法律。
 - 转写依赖本地模型，音频不上传第三方服务；但下载与访问行为本身仍受平台规则约束。
 - 请勿用于批量采集、再分发他人视频内容，或任何侵犯版权与隐私的用途。
 - 判断框架里的"合规红线"部分（如真人肖像 / 声音授权、客户素材保密）请根据自身场景调整。
