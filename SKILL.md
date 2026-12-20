@@ -202,7 +202,7 @@ HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 python "<SKILL_DIR>/scripts/asr_local.py
 | 笔记 MD（Markdown 文档） | `<NOTES_DIR>\<主题>_要点与建议.md`（**直接写这里，不再按日期开新目录**） |
 | 证据（m4s / mp4 / wav / transcript.txt / frames / 拼图） | `<EVIDENCE_DIR>\YYYY-MM-DD 视频转写\` |
 | 索引 | 更新 `学习笔记\00_目录索引.md`：份数 +1、按日期分组加一行、来源平台 |
-| 工作日志 | 追加到 `<WORKSPACE>\.workbuddy\memory\YYYY-MM-DD.md`：视频 ID、链路、时长与段数、ASR 校正、关键判断、诚实标注 |
+| 工作日志 | 追加到工作区的工作日志文件（如 `<WORKSPACE>\memory\YYYY-MM-DD.md`，若该 Agent 支持）：视频 ID、链路、时长与段数、ASR 校正、关键判断、诚实标注 |
 
 收尾：用文件呈现工具把笔记 + 逐字稿一起交给使用者；回复里给出浓缩版「讲了什么」+「最要紧的落点」+ 文件路径 + 诚实标注，结尾可留一个启发式反思问题。
 
